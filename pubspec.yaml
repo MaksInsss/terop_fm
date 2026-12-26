@@ -1,0 +1,35 @@
+name: terop_app
+description: Aplikasi Terop (Flutter) - pencatatan nota sewa terop, produk, pekerja dan upah. Klien untuk API Laravel Terop.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+  flutter: '>=3.47.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.5.0
+  cupertino_ui: ^1.1.1
+  cached_network_image: ^4.0.6
+  dio: ^5.7.0
+  image_cropper: ^14.1.0
+  image_picker: ^1.2.4
+  package_info_plus: ^8.3.0
+  provider: ^6.1.0
+  shared_preferences: ^2.2.0
+  pdf: ^3.14.0
+  printing: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

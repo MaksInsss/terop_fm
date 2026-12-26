@@ -1,0 +1,1 @@
+{"message":"The password field confirmation does not match. (and 1 more error)","errors":{"password":["The password field confirmation does not match.","The password field must be at least 8 characters."]}}
